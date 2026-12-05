@@ -1,1 +1,12 @@
 venv/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.env
+.env*
+profiles.json
+*.save
